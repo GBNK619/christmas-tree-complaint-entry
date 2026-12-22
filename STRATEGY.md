@@ -13,3 +13,8 @@
   complaint flips into absurd self-defence.
 - **Length:** Comfortably inside the 200-character cap, long enough to stack
   three grievances before the turn, short enough to read in one breath.
+
+**Validation:** Confirmed the entry in `main.ts` is a single line of 138
+characters, within the 200-character limit, written in the tree's own
+first-person voice, and anchored by a counted detail (the exact number of
+baubles it is holding).
